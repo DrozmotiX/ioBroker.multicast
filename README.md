@@ -90,6 +90,7 @@ The adapter is build to send up to 5-times a retry to ensure all state changes a
 ### __WORK IN PROGRESS__
 * (DutchmanNL) Dependencies updated to current versions
 * (DutchmanNL) Resolved remaining repository checker findings
+* (@GermanBluefox) The used receive port is reported to js-controller 8, which warns when a port is used twice
 
 ### 0.2.0-ALpha.1
 * (DutchmanNL) Maintenance: raise Node.js to 22, modernise CI and release tooling, update dependencies, resolve repository checker findings

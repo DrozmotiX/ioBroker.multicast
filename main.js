@@ -9,6 +9,7 @@ const utils = require('@iobroker/adapter-core');
 const randomToken = require('random-token');
 // Load your modules here, e.g.:
 const dgram = require('node:dgram');
+const { registerUsedResource } = require('./lib/usedResources');
 // const {clearTimeout} = require('timers');
 
 // Here Global variables
@@ -79,6 +80,7 @@ class Multicast extends utils.Adapter {
                     receiveaddress.port
                 } and send to ${send_ip}:${send_port}`,
             );
+            registerUsedResource(this, 'udpPort', { port: receiveaddress.port }).catch(() => {});
         });
         // Bind UDP listener to receice port
         multicast.bind(receive_port);
