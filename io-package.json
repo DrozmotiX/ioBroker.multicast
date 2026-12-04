@@ -85,6 +85,7 @@
         "readme": "https://github.com/DrozmotiX/ioBroker.multicast/blob/master/README.md",
         "loglevel": "info",
         "mode": "daemon",
+        "declareUsedResources": true,
         "type": "network",
         "compact": true,
         "connectionType": "local",
